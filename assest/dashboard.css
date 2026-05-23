@@ -1,0 +1,113 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Dashboard container */
+.dashboard-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: #3ab5c5;
+}
+
+/* Header text (plain, not in a box) */
+.dashboard-header {
+    text-align: center;
+}
+
+.dashboard-header h2 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+    color: #111827; /* Dark text */
+}
+
+.dashboard-header p {
+    font-size: 1.2rem;
+    color: #4b5563; /* Gray text */
+}
+
+/* Grid layout for dashboard boxes */
+.dashboard-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Dashboard boxes */
+.dashboard-box {
+    flex: 1 1 200px;
+    min-width: 200px;
+    max-width: 300px;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.dashboard-box i {
+    font-size: 2.5rem;
+}
+
+.dashboard-box span {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Box colors */
+.blue-box { background-color: #3b82f6; }   /* Blue */
+.green-box { background-color: #10b981; }  /* Green */
+.red-box { background-color: #ef4444; }    /* Red */
+.teal-box { background-color: #14b8a6; }   /* Teal */
+.pink-box { background-color: #ec4899; } /* Pink */
+.purple-box { background-color: #8b5cf6; } /* Purple */
+.yellow-box { background-color: #eaf916; }  /* yellow*/
+
+/* Hover effects */
+.dashboard-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+/* Logout row */
+.logout-row {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.logout-link {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #ef4444;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.logout-link:hover {
+    background-color: #dc2626;
+    transform: translateY(-3px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .dashboard-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}

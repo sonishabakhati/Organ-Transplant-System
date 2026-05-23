@@ -1,0 +1,125 @@
+/* =========================
+   GLOBAL STYLE
+========================= */
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container (if you use it inside dashboard) */
+.container{
+    width: 70%;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+/* Title */
+h2{
+    text-align: center;
+    color: 
+    #000000;
+}
+
+h3{
+    color: #34495e;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   FORM ELEMENTS
+========================= */
+
+input, select{
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus{
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52,152,219,0.4);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+    padding: 12px 18px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Next button */
+button[type="submit"],
+button.next{
+    background: #27ae60;
+    color: white;
+}
+
+button[type="submit"]:hover,
+button.next:hover{
+    background: #219150;
+}
+
+/* Back button */
+button.back{
+    background: #7f8c8d;
+    color: white;
+}
+
+button.back:hover{
+    background: #636e72;
+}
+
+/* =========================
+   STEP DESIGN
+========================= */
+
+#step1, #step2, #step3{
+    padding: 10px;
+}
+
+/* Step box animation */
+#step1, #step2, #step3{
+    animation: fade 0.3s ease-in-out;
+}
+
+@keyframes fade{
+    from{opacity:0; transform: translateY(10px);}
+    to{opacity:1; transform: translateY(0);}
+}
+
+/* =========================
+   FILE INPUT STYLE
+========================= */
+
+input[type="file"]{
+    padding: 10px;
+    background: #f8f9fa;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+    .container{
+        width: 90%;
+    }
+}

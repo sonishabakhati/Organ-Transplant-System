@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 95%;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* TABLE */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.data-table th {
+    background: #2c3e50;
+    color: white;
+}
+
+/* SCORE */
+.score {
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn-green {
+    background: #28a745;
+    color: white;
+}
+
+.btn-submit {
+    background: #007bff;
+    color: white;
+    margin-top: 8px;
+    width: 100%;
+}
+
+/* FORM */
+.apply-form {
+    display: none;
+    margin-top: 10px;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.apply-form input,
+.apply-form select {
+    width: 100%;
+    margin: 6px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* HOVER EFFECT */
+.data-table tr:hover {
+    background: #f1f1f1;
+}
+.file-box {
+    position: relative;
+    width: 100%;
+    margin: 10px 0;
+}
+
+/* Hide default file input styling */
+.file-box input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    cursor: pointer;
+}
+
+/* Floating inside text style */
+.file-label {
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    background: #fff;
+    padding: 0 5px;
+    font-size: 13px;
+    color: #555;
+}
+.btn-back {
+    display: inline-block;
+    margin: 10px 0 20px 0;
+    padding: 10px 15px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn-back:hover {
+    background: #000;
+}
